@@ -1,5 +1,7 @@
 # V2A · Video to Audio
 
+[![Download Latest Release](https://img.shields.io/badge/Download_Latest_Release-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/islandcleaner/V2A/releases/latest)
+
 V2A is a lightweight Windows app that lets you **listen before you save**. Keep the whole soundtrack or pick out a single line of dialogue without opening a separate audio editor. Your video stays on your computer.
 
 ## How to use V2A

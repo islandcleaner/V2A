@@ -1,0 +1,25 @@
+# V2A
+
+Extract audio from a video on Windows. Preview the waveform, select a time range, and export the selection as MP3 or WAV.
+
+## Build on Windows x64
+
+Use PowerShell with .NET Framework 4.8 and the [WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) installed.
+
+Create a folder named `bin` next to `src`. Place the following five files directly inside it.
+
+1. Download a [Windows x64 FFmpeg essentials build](https://www.gyan.dev/ffmpeg/builds/). Copy `ffmpeg.exe` and `ffprobe.exe` from its bin folder.
+2. Download the [Microsoft.Web.WebView2 1.0.3537.50 NuGet package](https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.3537.50) and unpack the .nupkg as a ZIP archive. Copy `Microsoft.Web.WebView2.Core.dll` and `Microsoft.Web.WebView2.WinForms.dll` from `lib/net462/`, plus the x64 `WebView2Loader.dll` from `runtimes/win-x64/native/`.
+
+From the repository root, build and launch the app.
+
+```powershell
+.\src\build.ps1
+.\V2A.exe
+```
+
+Keep the bin folder next to V2A.exe. The build script generates the app icon. To run the tests, use `.\src\test.ps1` in an interactive Windows desktop session. Tests generate media in the build folder.
+
+## Dependencies
+
+FFmpeg, FFprobe and WebView2 are downloaded separately and remain under their respective licenses.
